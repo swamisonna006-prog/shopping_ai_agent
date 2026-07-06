@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1001",
+    "customer": "Alice",
+    "status": "Delivered",
+    "amount": 99.99,
+    "address": "123 Main St, New York, NY 10001",
+    "items": "Premium Wireless Headset"
+  },
+  {
+    "id": "1002",
+    "customer": "Bob",
+    "status": "Shipped",
+    "amount": 49.50,
+    "address": "456 Oak Ave, San Francisco, CA 94102",
+    "items": "Ergonomic USB Mouse"
+  },
+  {
+    "id": "1003",
+    "customer": "Charlie",
+    "status": "Processing",
+    "amount": 129.00,
+    "address": "789 Pine Lane, Seattle, WA 98101",
+    "items": "Mechanical Keyboard"
+  },
+  {
+    "id": "1004",
+    "customer": "David",
+    "status": "Delivered",
+    "amount": 25.00,
+    "address": "222 Elm St, Austin, TX 78701",
+    "items": "AAA Batteries"
+  }
+]
