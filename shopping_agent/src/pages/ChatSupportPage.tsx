@@ -19,6 +19,8 @@ interface CartItem {
   image: string;
 }
 
+const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:8000";
+
 export default function ChatSupportPage() {
   const [messages, setMessages] = useState<Message[]>([
     {
@@ -36,7 +38,7 @@ export default function ChatSupportPage() {
   const [orders, setOrders] = useState<Order[]>(mockOrders);
 
   const fetchOrders = () => {
-    fetch("http://localhost:8000/api/orders")
+    fetch(`${API_BASE}/api/orders`)
       .then(res => {
         if (!res.ok) throw new Error("Failed to fetch orders");
         return res.json();
@@ -92,7 +94,7 @@ export default function ChatSupportPage() {
     setIsTyping(true);
 
     // Real AI agent API fetch
-    fetch("http://localhost:8000/api/chat", {
+    fetch(`${API_BASE}/api/chat`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
